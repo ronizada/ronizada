@@ -44,6 +44,14 @@ Transformando ideias, café e alguns bugs em projetos reais. ☕💻
 
 ## 🚀 Projetos em destaque
 
+### 🛡️ Ecossistema G.A.R (GTA V RP) — Bot Discord + Painel Tático Web
+
+Sistema completo criado para organização de **Roleplay (GTA RP) no GTA V**, integrando um **[Bot Discord](https://github.com/ronizada/gar-bot)** em Components V2 e um **[Painel Tático Web](https://github.com/ronizada/gar-painel)** conectados ao mesmo banco PostgreSQL.
+
+O bot automatiza registros, hierarquia, padronização de apelidos/cargos, importação em lote, auditoria e apreensões com **motor local de inferência de veículos** (fuzzy matching, fonética e auto-aprendizado). O painel web oferece telemetria operacional, perfil de pilotos, proxy de evidências e exportação de relatórios oficiais em **PDF A4 vetorial**.
+
+`Python` `discord.py` `FastAPI` `React` `TypeScript` `Tailwind CSS` `SQLAlchemy` `PostgreSQL`
+
 ### 🎮 Caroninhas Party
 
 Portal web de minijogos multiplayer em tempo real, com salas públicas e privadas, autenticação de usuários, avatares e gerenciamento de partidas.
