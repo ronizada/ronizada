@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140" role="img">
+<title>Build passed — evoluindo um commit de cada vez</title>
+
+<defs>
+  <linearGradient id="waveGrad" x1="0" x2="1">
+    <stop offset="0" stop-color="#3b82f6"/>
+    <stop offset=".55" stop-color="#38bdf8"/>
+    <stop offset="1" stop-color="#22d3ee"/>
+  </linearGradient>
+</defs>
+<path fill="url(#waveGrad)" fill-opacity=".18" d="M0 68 C 200 30 400 106 600 68 S 1000 30 1200 68 V140 H0Z">
+  <animate attributeName="d" dur="9s" repeatCount="indefinite"
+           values="M0 68 C 200 30 400 106 600 68 S 1000 30 1200 68 V140 H0Z;
+                   M0 78 C 200 106 400 34 600 78 S 1000 106 1200 60 V140 H0Z;
+                   M0 68 C 200 30 400 106 600 68 S 1000 30 1200 68 V140 H0Z"/>
+</path>
+<path fill="url(#waveGrad)" fill-opacity=".34" d="M0 96 C 250 76 450 122 650 96 S 1000 76 1200 100 V140 H0Z">
+  <animate attributeName="d" dur="7s" repeatCount="indefinite"
+           values="M0 96 C 250 76 450 122 650 96 S 1000 76 1200 100 V140 H0Z;
+                   M0 102 C 250 122 450 80 650 104 S 1000 120 1200 92 V140 H0Z;
+                   M0 96 C 250 76 450 122 650 96 S 1000 76 1200 100 V140 H0Z"/>
+</path>
+<text x="600" y="34" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="14">
+  <tspan fill="#34d399">✓</tspan>
+  <tspan fill="#7b8fb2">  build passed  ·  </tspan>
+  <tspan fill="#e8f0fe">evoluindo um commit de cada vez</tspan>
+  <tspan fill="#22d3ee"> ▌</tspan>
+</text>
+
+</svg>

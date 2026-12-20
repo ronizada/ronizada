@@ -1,0 +1,41 @@
+name: Atualizar estatísticas do perfil
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "profile/gen_stats.py"
+      - "profile/theme.py"
+      - ".github/workflows/stats.yml"
+  schedule:
+    - cron: "17 6 * * *" # todo dia às ~03h17 (Horário de Brasília)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar cards de estatísticas e heatmaps
+        env:
+          # Usa METRICS_TOKEN (PAT com escopos repo + read:user) para incluir privados;
+          # caso não exista, cai automaticamente para o github.token padrão (dados públicos).
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python profile/gen_stats.py
+
+      - name: Commit e push das atualizações
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/stats.svg profile/langs.svg profile/heatmap.svg profile/heatmap-3d.svg
+          git diff --cached --quiet || git commit -m "chore: atualiza estatísticas do perfil"
+          git push

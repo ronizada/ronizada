@@ -1,107 +1,82 @@
- 
 <div align="center">
 
-# Olá, eu sou o Roni! 👋
+<img src="profile/header.svg" width="100%" alt="Roni Herculano — Sistemas de Informação no IFES · Full-Stack & Sistemas Distribuídos" />
 
-### Estudante de Sistemas de Informação e desenvolvedor em formação
+<br/>
 
-Transformando ideias, café e alguns bugs em projetos reais. ☕💻
+<a href="https://www.linkedin.com/in/roni-herculano-55b6a8285/"><img src="https://img.shields.io/badge/LINKEDIN-0d1322?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YmRmOCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+<a href="https://github.com/ronizada/gar-painel"><img src="https://img.shields.io/badge/ECOSSISTEMA%20G.A.R-38bdf8?style=for-the-badge&logo=github&logoColor=070b14" alt="Ecossistema G.A.R" /></a>
+<a href="https://github.com/ronizada?tab=repositories"><img src="https://img.shields.io/badge/REPOSITÓRIOS-0d1322?style=for-the-badge&logo=git&logoColor=22d3ee" alt="Repositórios no GitHub" /></a>
 
 </div>
 
----
+## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
 
-## 👨‍💻 Sobre mim
+<p align="center">
+  <img src="profile/about-card.svg" width="880" alt="Estudante de Sistemas de Informação no IFES (Cachoeiro de Itapemirim, ES), construindo aplicações full-stack, bots em produção e sistemas distribuídos." />
+</p>
 
-- 🎓 Estudante de **Sistemas de Informação no IFES**
-- 🚀 Desenvolvendo aplicações web, desktop e sistemas distribuídos
-- 💡 Interesse em desenvolvimento de software, arquitetura de sistemas e soluções interativas
-- 📚 Explorando tecnologias como **Java, Python, JavaScript, PostgreSQL e Docker**
-- 🛠️ Aprendendo na prática, construindo projetos e enfrentando novos desafios
+## <img src="profile/title-projects.svg" width="880" alt="02 / Projetos em destaque" />
 
----
+<p align="center">
+  <a href="https://github.com/ronizada/gar-painel"><img src="profile/project-gar-painel.svg" width="49%" alt="G.A.R — Painel Tático Web" /></a>
+  <a href="https://github.com/ronizada/gar-bot"><img src="profile/project-gar-bot.svg" width="49%" alt="G.A.R — Bot Discord" /></a>
+</p>
 
-## 🛠️ Tecnologias e ferramentas
+<p align="center">
+  <a href="https://github.com/ronizada/Achados-Perdidos-Blockchain"><img src="profile/project-blockchain.svg" width="880" alt="Achados & Perdidos — Blockchain Ethereum Sepolia" /></a>
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/ronizada/silk-road-painel"><img src="profile/project-silk-painel.svg" width="49%" alt="Silk Road — Painel Administrativo" /></a>
+  <a href="https://github.com/ronizada/silk-bot"><img src="profile/project-silk-bot.svg" width="49%" alt="Silk Road — Bot Discord" /></a>
+</p>
 
-<img src="https://skillicons.dev/icons?i=java,python,js,nodejs,html,css,postgres,docker,git,github,vscode" />
+## <img src="profile/title-stack.svg" width="880" alt="03 / Tecnologias" />
 
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,solidity,react,nextjs,vite,tailwind,nodejs,express,fastapi,postgres,sqlite,docker,nginx,git,github,githubactions,vscode&theme=dark&perline=10" alt="Python, TypeScript, JavaScript, Java, Solidity, React, Next.js, Vite, Tailwind CSS, Node.js, Express, FastAPI, PostgreSQL, SQLite, Docker, NGINX, Git, GitHub, GitHub Actions e VS Code" />
+</p>
 
+◆ **LINGUAGENS**<br>
+<kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>Java</kbd> <kbd>Solidity</kbd> <kbd>SQL</kbd>
 
----
+◆ **FRONTEND & WEB**<br>
+<kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Vite</kbd> <kbd>Tailwind CSS</kbd> <kbd>HTML5</kbd> <kbd>CSS3</kbd>
 
-## 🔥 Sequência de contribuições
+◆ **BACKEND, BOTS & WEB3**<br>
+<kbd>FastAPI</kbd> <kbd>Node.js</kbd> <kbd>Express</kbd> <kbd>discord.py</kbd> <kbd>SQLAlchemy</kbd> <kbd>gRPC</kbd> <kbd>Socket.IO</kbd> <kbd>Ethereum · MetaMask</kbd>
 
-<div align="center">
+◆ **BANCO DE DADOS & INFRA**<br>
+<kbd>PostgreSQL</kbd> <kbd>SQLite</kbd> <kbd>Docker</kbd> <kbd>NGINX</kbd> <kbd>Grafana Loki</kbd> <kbd>Git</kbd> <kbd>GitHub Actions</kbd> <kbd>Discloud</kbd>
 
-<img src="https://streak-stats.demolab.com?user=ronizada&theme=tokyonight&hide_border=true&locale=pt_BR"/>
+## <img src="profile/title-stats.svg" width="880" alt="04 / Atividade" />
 
-</div>
+<p align="center">
+  <img src="profile/stats.svg" width="880" alt="Estatísticas do GitHub" />
+</p>
+<p align="center">
+  <img src="profile/langs.svg" width="880" alt="Linguagens mais usadas" />
+</p>
+<p align="center">
+  <img src="profile/heatmap.svg" width="880" alt="Contribuições no último ano" />
+</p>
+<p align="center">
+  <img src="profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
+</p>
 
----
-
-## 🚀 Projetos em destaque
-
-### 🛡️ Ecossistema G.A.R (GTA V RP) — Bot Discord + Painel Tático Web
-
-Sistema completo criado para organização de **Roleplay (GTA RP) no GTA V**, integrando um **[Bot Discord](https://github.com/ronizada/gar-bot)** em Components V2 e um **[Painel Tático Web](https://github.com/ronizada/gar-painel)** conectados ao mesmo banco PostgreSQL.
-
-O bot automatiza registros, hierarquia, padronização de apelidos/cargos, importação em lote, auditoria e apreensões com **motor local de inferência de veículos** (fuzzy matching, fonética e auto-aprendizado). O painel web oferece telemetria operacional, perfil de pilotos, proxy de evidências e exportação de relatórios oficiais em **PDF A4 vetorial**.
-
-`Python` `discord.py` `FastAPI` `React` `TypeScript` `Tailwind CSS` `SQLAlchemy` `PostgreSQL`
-
-### 🎮 Caroninhas Party
-
-Portal web de minijogos multiplayer em tempo real, com salas públicas e privadas, autenticação de usuários, avatares e gerenciamento de partidas.
-
-Conta com três modalidades: **Impostor**, **Quem Sou Eu?** e **Corrida do Conhecimento**, utilizando comunicação em tempo real por Socket.IO e uma API independente para gerenciamento de perguntas e respostas.
-
-`JavaScript` `Node.js` `Express` `Socket.IO` `PostgreSQL`
-
-### 📦 Achados & Perdidos Inteligente — JavaFX + gRPC
-
-Sistema desktop para gerenciamento de pessoas, objetos encontrados, compartimentos de armazenamento e devoluções, com regras de negócio, gráficos e relatórios.
-
-Evoluído para uma **arquitetura distribuída**, integrando um cliente JavaFX a um servidor Python por meio de gRPC e Protocol Buffers. Inclui consultas remotas ao PostgreSQL, verificação de conectividade e tratamento de falhas de comunicação.
-
-`Java` `JavaFX` `Python` `gRPC` `Protocol Buffers` `PostgreSQL` `JDBC` `JasperReports`
-
-### 🛒 Code Store
-
-Painel administrativo para gerenciamento de módulos de bots do Discord em múltiplos servidores.
-
-Permite organizar servidores, controlar módulos individualmente e administrar suas configurações por meio de uma interface web.
-
-`JavaScript` `PostgreSQL` `Discord`
-
-### ☁️ Orquestração de Aplicação Distribuída
-
-Projeto de infraestrutura distribuída, integrando uma API FastAPI, banco PostgreSQL, proxy reverso NGINX e centralização de logs com Loki.
-
-Os serviços são executados em contêineres e distribuídos entre máquinas virtuais, explorando comunicação entre serviços, persistência e orquestração.
-
-`Python` `FastAPI` `Docker` `PostgreSQL` `NGINX` `Loki`
-
----
-
-## 📫 Contato
+## <img src="profile/title-contact.svg" width="880" alt="05 / Contato" />
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-ronizada-181717?style=for-the-badge&logo=github)](https://github.com/ronizada)
+<p><em>Aberto a estágios, projetos desafiadores e boas conversas sobre desenvolvimento e arquitetura de software.</em></p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roni-herculano-55b6a8285/)
+<a href="https://www.linkedin.com/in/roni-herculano-55b6a8285/">LinkedIn</a> ·
+<a href="https://github.com/ronizada?tab=repositories">Repositórios</a> ·
+<a href="https://github.com/ronizada/gar-painel">Ecossistema G.A.R</a>
 
-</div>
+<br/><br/>
 
----
-
-<div align="center">
-
-### Construindo projetos, corrigindo bugs e evoluindo um commit de cada vez.
-
-<img src="https://komarev.com/ghpvc/?username=ronizada&color=6c8cff&style=flat-square" />
+<img src="profile/footer.svg" width="100%" alt="Build passed — evoluindo um commit de cada vez" />
 
 </div>

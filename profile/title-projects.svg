@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 52" width="880" height="52" role="img">
+<title>02 / PROJETOS</title>
+
+<defs>
+  <linearGradient id="ln" x1="0" x2="1">
+    <stop offset="0" stop-color="#3b82f6" stop-opacity=".75"/>
+    <stop offset=".5" stop-color="#22d3ee" stop-opacity=".4"/>
+    <stop offset="1" stop-color="#2a416b" stop-opacity=".15"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="10" width="38" height="30" rx="7" fill="#3b82f6" fill-opacity=".14" stroke="#3b82f6" stroke-opacity=".5"/>
+<text x="20" y="29.5" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="700" fill="#38bdf8" text-anchor="middle">02</text>
+<text x="52" y="30" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="14.5" font-weight="600">
+  <tspan fill="#22d3ee">$ </tspan><tspan fill="#e8f0fe">ls projetos/ --destaque</tspan>
+</text>
+<rect x="292" y="24.5" width="482" height="1.5" rx=".75" fill="url(#ln)"/>
+<rect x="790" y="12" width="89" height="26" rx="6" fill="#0d1322" stroke="#2a416b"/>
+<text x="835.0" y="29" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#38bdf8" text-anchor="middle" letter-spacing="2">PROJETOS</text>
+
+</svg>

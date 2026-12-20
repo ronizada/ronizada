@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 198" width="880" height="198" role="img">
+<title>Estudante de Sistemas de Informação no IFES, construindo aplicações full-stack, bots em produção e sistemas distribuídos.</title>
+
+<defs>
+  <linearGradient id="topAccent" x1="0" x2="1">
+    <stop offset="0" stop-color="#3b82f6"/>
+    <stop offset=".55" stop-color="#22d3ee"/>
+    <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="abGlow" cx=".08" cy=".2" r=".65">
+    <stop offset="0" stop-color="#3b82f6" stop-opacity=".14"/>
+    <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="abClip"><rect width="880" height="198" rx="12"/></clipPath>
+</defs>
+<rect x=".5" y=".5" width="879" height="197" rx="12" fill="#0d1322" stroke="#1d2b45"/>
+<rect width="880" height="198" rx="12" fill="url(#abGlow)"/>
+<g clip-path="url(#abClip)"><rect x="0" y="0" width="880" height="3" fill="url(#topAccent)"/></g>
+<path d="M10 22 V10 H22 M858 10 H870 V22 M10 176 V188 H22 M858 188 H870 V176" fill="none" stroke="#2a416b" stroke-width="1.5" stroke-linecap="round"/>
+
+<text x="30" y="38" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#38bdf8" text-anchor="start" letter-spacing="2">SOBRE MIM · DESENVOLVIMENTO DE SOFTWARE</text>
+<text x="30" y="72" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#b4c5e0" text-anchor="start">Estudante de Sistemas de Informação no IFES (Cachoeiro de</text>
+<text x="30" y="96" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#b4c5e0" text-anchor="start">Itapemirim, ES), focado em construir aplicações completas —</text>
+<text x="30" y="120" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#b4c5e0" text-anchor="start">de painéis web e bots em produção a sistemas distribuídos.</text>
+
+<rect x="30" y="146" width="88" height="24" rx="6" fill="#22d3ee" fill-opacity=".11" stroke="#22d3ee" stroke-opacity=".42"/><text x="74.0" y="162" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#22d3ee" text-anchor="middle">IFES · SI</text><rect x="126" y="146" width="95" height="24" rx="6" fill="#22d3ee" fill-opacity=".11" stroke="#22d3ee" stroke-opacity=".42"/><text x="173.5" y="162" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#22d3ee" text-anchor="middle">Full-Stack</text><rect x="229" y="146" width="102" height="24" rx="6" fill="#22d3ee" fill-opacity=".11" stroke="#22d3ee" stroke-opacity=".42"/><text x="280.0" y="162" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#22d3ee" text-anchor="middle">Bots &amp; APIs</text><rect x="339" y="146" width="110" height="24" rx="6" fill="#22d3ee" fill-opacity=".11" stroke="#22d3ee" stroke-opacity=".42"/><text x="394.0" y="162" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#22d3ee" text-anchor="middle">Distribuídos</text>
+
+<line x1="552" y1="26" x2="552" y2="172" stroke="#1d2b45" stroke-width="1"/>
+<rect x="576" y="32" width="3.5" height="34" rx="1.75" fill="#3b82f6"/><text x="592" y="44" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#3b82f6" text-anchor="start" letter-spacing="1.8">FORMAÇÃO</text><text x="592" y="63" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#e8f0fe" text-anchor="start">Sistemas de Informação · IFES</text><rect x="576" y="84" width="3.5" height="34" rx="1.75" fill="#22d3ee"/><text x="592" y="96" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#22d3ee" text-anchor="start" letter-spacing="1.8">ESPECIALIDADE</text><text x="592" y="115" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#e8f0fe" text-anchor="start">Web, APIs, Bots &amp; Blockchain</text><rect x="576" y="136" width="3.5" height="34" rx="1.75" fill="#34d399"/><text x="592" y="148" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#34d399" text-anchor="start" letter-spacing="1.8">BASE TÉCNICA</text><text x="592" y="167" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#e8f0fe" text-anchor="start">Python · TypeScript · PostgreSQL</text>
+
+</svg>

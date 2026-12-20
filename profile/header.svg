@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img">
+<title>Roni Herculano — Sistemas de Informação no IFES · Full-Stack &amp; Sistemas Distribuídos</title>
+
+<defs>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#3b82f6" stroke-opacity=".06" stroke-width="1"/>
+    <circle cx="0" cy="0" r="1.2" fill="#22d3ee" fill-opacity=".18"/>
+  </pattern>
+  <radialGradient id="g1" cx=".14" cy=".18" r=".58">
+    <stop offset="0" stop-color="#3b82f6" stop-opacity=".28"/>
+    <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2" cx=".88" cy=".85" r=".52">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity=".18"/>
+    <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="nameGrad" x1="0" x2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset=".52" stop-color="#38bdf8"/>
+    <stop offset="1" stop-color="#22d3ee"/>
+  </linearGradient>
+  <linearGradient id="barGrad" x1="0" x2="1">
+    <stop offset="0" stop-color="#3b82f6"/>
+    <stop offset="1" stop-color="#22d3ee"/>
+  </linearGradient>
+  <linearGradient id="scan" x1="0" x2="1">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#22d3ee" stop-opacity=".9"/>
+    <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="clipCard"><rect width="1200" height="320" rx="14"/></clipPath>
+  <clipPath id="revealName">
+    <rect x="0" y="0" width="0" height="320">
+      <animate attributeName="width" from="0" to="660" dur="1.15s" begin=".1s" fill="freeze"
+               calcMode="spline" keyTimes="0;1" keySplines=".2 .75 .25 1"/>
+    </rect>
+  </clipPath>
+  <style>@keyframes bl{50%{opacity:0}} .cur{animation:bl 1s steps(1) infinite}</style>
+</defs>
+
+<rect width="1200" height="320" rx="14" fill="#070b14"/>
+<rect width="1200" height="320" rx="14" fill="url(#grid)"/>
+<rect width="1200" height="320" rx="14" fill="url(#g1)"/>
+<rect width="1200" height="320" rx="14" fill="url(#g2)"/>
+<g clip-path="url(#clipCard)">
+  <rect x="-260" y="0" width="260" height="2.5" fill="url(#scan)">
+    <animate attributeName="x" values="-260;1200;1200" keyTimes="0;.55;1" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<rect x=".5" y=".5" width="1199" height="319" rx="14" fill="none" stroke="#1d2b45"/>
+<path d="M12 28 V12 H28 M1172 12 H1188 V28 M12 292 V308 H28 M1172 308 H1188 V292" fill="none" stroke="#2a416b" stroke-width="1.5" stroke-linecap="round"/>
+
+<circle cx="64" cy="50" r="4.5" fill="#34d399">
+  <animate attributeName="opacity" values="1;.28;1" dur="1.9s" repeatCount="indefinite"/>
+</circle>
+<text x="78" y="55" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="500" fill="#7b8fb2" text-anchor="start" letter-spacing="1.2">~/ronizada  ·  online  ·  Cachoeiro de Itapemirim, ES</text>
+
+<g clip-path="url(#revealName)">
+  <text x="56" y="138" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="72" font-weight="800" fill="url(#nameGrad)" text-anchor="start" letter-spacing="-1.8">Roni Herculano</text>
+</g>
+
+<rect x="58" y="158" width="0" height="4" rx="2" fill="url(#barGrad)">
+  <animate attributeName="width" from="0" to="148" dur=".85s" begin=".75s" fill="freeze"/>
+</rect>
+
+<text x="58" y="206" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="16" font-weight="500" fill="#b4c5e0" opacity="0"><tspan fill="#22d3ee">&gt; </tspan>Sistemas de Informação · IFES<tspan fill="#38bdf8" class="cur"> ▌</tspan><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.2810;0.3333;0.96;1" dur="10.5s" repeatCount="indefinite"/></text><text x="58" y="206" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="16" font-weight="500" fill="#b4c5e0" opacity="0"><tspan fill="#22d3ee">&gt; </tspan>Full-Stack · Python · TypeScript · Java<tspan fill="#38bdf8" class="cur"> ▌</tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3333;0.3762;0.6143;0.6667;1" dur="10.5s" repeatCount="indefinite"/></text><text x="58" y="206" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="16" font-weight="500" fill="#b4c5e0" opacity="0"><tspan fill="#22d3ee">&gt; </tspan>Automação, Sistemas Distribuídos &amp; Web3<tspan fill="#38bdf8" class="cur"> ▌</tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6667;0.7095;0.9476;0.9990;1" dur="10.5s" repeatCount="indefinite"/></text>
+
+<rect x="58" y="240" width="88" height="24" rx="6" fill="#38bdf8" fill-opacity=".11" stroke="#38bdf8" stroke-opacity=".42"/><text x="102.0" y="256" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#38bdf8" text-anchor="middle">IFES · SI</text><rect x="154" y="240" width="95" height="24" rx="6" fill="#38bdf8" fill-opacity=".11" stroke="#38bdf8" stroke-opacity=".42"/><text x="201.5" y="256" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#38bdf8" text-anchor="middle">Full-Stack</text><rect x="257" y="240" width="110" height="24" rx="6" fill="#38bdf8" fill-opacity=".11" stroke="#38bdf8" stroke-opacity=".42"/><text x="312.0" y="256" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#38bdf8" text-anchor="middle">Discord Bots</text><rect x="375" y="240" width="161" height="24" rx="6" fill="#38bdf8" fill-opacity=".11" stroke="#38bdf8" stroke-opacity=".42"/><text x="455.5" y="256" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#38bdf8" text-anchor="middle">Web3 &amp; Distribuídos</text>
+
+<!-- Painel de código à direita -->
+<g>
+  <rect x="688" y="42" width="460" height="236" rx="12" fill="#0d1322" stroke="#2a416b"/>
+  <rect x="688" y="42" width="460" height="34" rx="12" fill="#111a2e"/>
+  <rect x="688" y="64" width="460" height="12" fill="#111a2e"/>
+  <line x1="688" y1="76" x2="1148" y2="76" stroke="#1d2b45"/>
+  <circle cx="708" cy="59" r="5" fill="#ef4444" fill-opacity=".85"/>
+  <circle cx="725" cy="59" r="5" fill="#f59e0b" fill-opacity=".85"/>
+  <circle cx="742" cy="59" r="5" fill="#22c55e" fill-opacity=".85"/>
+  <text x="764" y="63" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" font-weight="500" fill="#7b8fb2" text-anchor="start">roni.profile.ts</text>
+  <text x="1132" y="63" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="600" fill="#4a628a" text-anchor="end" letter-spacing="1">TS · UTF-8</text>
+  <text x="722" y="106" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" fill="#33476b" text-anchor="end">1</text><text x="738" y="106" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="13" opacity="0" xml:space="preserve"><tspan fill="#38bdf8">const</tspan><tspan fill="#e8f0fe"> roni</tspan><tspan fill="#7b8fb2"> = {</tspan><animate attributeName="opacity" from="0" to="1" dur=".35s" begin="0.45s" fill="freeze"/></text><text x="722" y="130" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" fill="#33476b" text-anchor="end">2</text><text x="738" y="130" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="13" opacity="0" xml:space="preserve"><tspan fill="#22d3ee">  curso</tspan><tspan fill="#7b8fb2">:  </tspan><tspan fill="#34d399">&quot;Sistemas de Informação&quot;</tspan><tspan fill="#7b8fb2">,</tspan><animate attributeName="opacity" from="0" to="1" dur=".35s" begin="0.63s" fill="freeze"/></text><text x="722" y="154" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" fill="#33476b" text-anchor="end">3</text><text x="738" y="154" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="13" opacity="0" xml:space="preserve"><tspan fill="#22d3ee">  campus</tspan><tspan fill="#7b8fb2">: </tspan><tspan fill="#34d399">&quot;IFES · Cachoeiro, ES&quot;</tspan><tspan fill="#7b8fb2">,</tspan><animate attributeName="opacity" from="0" to="1" dur=".35s" begin="0.81s" fill="freeze"/></text><text x="722" y="178" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" fill="#33476b" text-anchor="end">4</text><text x="738" y="178" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="13" opacity="0" xml:space="preserve"><tspan fill="#22d3ee">  stack</tspan><tspan fill="#7b8fb2">:  </tspan><tspan fill="#34d399">[&quot;Python&quot;, &quot;TS&quot;, &quot;Java&quot;]</tspan><tspan fill="#7b8fb2">,</tspan><animate attributeName="opacity" from="0" to="1" dur=".35s" begin="0.99s" fill="freeze"/></text><text x="722" y="202" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" fill="#33476b" text-anchor="end">5</text><text x="738" y="202" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="13" opacity="0" xml:space="preserve"><tspan fill="#22d3ee">  foco</tspan><tspan fill="#7b8fb2">:   </tspan><tspan fill="#34d399">[&quot;Web&quot;, &quot;Bots&quot;, &quot;Distribuídos&quot;]</tspan><tspan fill="#7b8fb2">,</tspan><animate attributeName="opacity" from="0" to="1" dur=".35s" begin="1.17s" fill="freeze"/></text><text x="722" y="226" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" fill="#33476b" text-anchor="end">6</text><text x="738" y="226" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="13" opacity="0" xml:space="preserve"><tspan fill="#22d3ee">  infra</tspan><tspan fill="#7b8fb2">:  </tspan><tspan fill="#34d399">&quot;PostgreSQL · Docker&quot;</tspan><tspan fill="#7b8fb2">,</tspan><animate attributeName="opacity" from="0" to="1" dur=".35s" begin="1.35s" fill="freeze"/></text><text x="722" y="250" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" fill="#33476b" text-anchor="end">7</text><text x="738" y="250" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="13" opacity="0" xml:space="preserve"><tspan fill="#7b8fb2">};</tspan><animate attributeName="opacity" from="0" to="1" dur=".35s" begin="1.53s" fill="freeze"/></text>
+</g>
+
+</svg>
