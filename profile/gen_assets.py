@@ -306,6 +306,91 @@ def project_half(slug: str, kicker: str, name: str, desc: str, stack, color: str
     save(f"project-{slug}.svg", svg(W, H, "\n".join(out), f"{name}: {desc}"))
 
 
+def project_nexo_wide():
+    """Card destaque full-width do Nexo Screen com mini-diagrama Desktop <-> Server."""
+    W, H = 880, 232
+    status = "SELF-HOSTED · MIT"
+    stw = int(len(status) * 6.9) + 28
+    desc = (
+        "Compartilhamento de tela WebRTC (até 1440p 60 FPS) para Windows com captura de "
+        "áudio nativa em C++17 (WASAPI) sem eco do Discord, salas permanentes e auto-update SHA-256."
+    )
+    lines = wrap(desc, 57)[:3]
+
+    body = f"""
+<defs>
+  <linearGradient id="sweepN" x1="0" x2="1">
+    <stop offset="0" stop-color="{TEAL}" stop-opacity="0"/>
+    <stop offset=".5" stop-color="{CYAN}"/>
+    <stop offset="1" stop-color="{BLUE}" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="clipN"><rect width="{W}" height="{H}" rx="12"/></clipPath>
+  <radialGradient id="glN" cx=".88" cy=".2" r=".7">
+    <stop offset="0" stop-color="{TEAL}" stop-opacity=".22"/>
+    <stop offset=".55" stop-color="{BLUE}" stop-opacity=".09"/>
+    <stop offset="1" stop-color="{BLUE}" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>
+<rect width="{W}" height="{H}" rx="12" fill="url(#glN)"/>
+<g clip-path="url(#clipN)">
+  <rect x="-260" y="0" width="260" height="3" fill="url(#sweepN)">
+    <animate attributeName="x" values="-260;{W};{W}" keyTimes="0;.55;1" dur="4.6s" repeatCount="indefinite"/>
+  </rect>
+</g>
+{corners(W, H, 10, 12, BORDER_HI)}
+
+{text(28, 36, "DESKTOP · TEMPO REAL · OPEN SOURCE", 11, TEAL, MONO, 700, "start", 'letter-spacing="2"')}
+{text(28, 70, "Nexo Screen — Streaming P2P", 24, TEXT, SANS, 800)}
+
+<rect x="{W-24-stw}" y="20" width="{stw}" height="22" rx="11" fill="{GREEN}" fill-opacity=".12" stroke="{GREEN}" stroke-opacity=".5"/>
+<circle cx="{W-24-stw+12}" cy="31" r="3.5" fill="{GREEN}">
+  <animate attributeName="opacity" values="1;.3;1" dur="1.7s" repeatCount="indefinite"/>
+</circle>
+{text(W-24-stw/2+6, 35, status, 10, GREEN, MONO, 700, "middle", 'letter-spacing="1"')}
+
+{"".join(text(28, 102 + i * 22, ln, 14, SUBTEXT) for i, ln in enumerate(lines))}
+
+{chips(28, H - 44, ["Electron", "C++17", "WebRTC", "Node.js", "PostgreSQL", "Docker"], TEAL, 7, 11)}
+
+<!-- Mini diagrama de arquitetura Desktop <-> Server -->
+<g>
+  <rect x="556" y="54" width="298" height="158" rx="10" fill="{PANEL2}" stroke="{BORDER_HI}"/>
+  {text(572, 74, "ARQUITETURA EM TEMPO REAL", 10, MUTED, MONO, 700, "start", 'letter-spacing="1.6"')}
+
+  <!-- Bloco Desktop -->
+  <rect x="572" y="84" width="266" height="42" rx="7" fill="{BG}" stroke="{TEAL}" stroke-opacity=".6"/>
+  <circle cx="588" cy="105" r="4" fill="{TEAL}"/>
+  {text(600, 101, "DESKTOP · WINDOWS 11", 10, TEAL, MONO, 700, "start", 'letter-spacing="1"')}
+  {text(600, 117, "Electron + C++17 (WASAPI)", 12, TEXT, MONO, 500)}
+
+  <!-- Conector animado -->
+  <line x1="705" y1="126" x2="705" y2="158" stroke="{CYAN}" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="705" cy="128" r="3" fill="{CYAN}">
+    <animate attributeName="cy" values="128;156;128" dur="2.0s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="720" y="133" width="114" height="18" rx="4" fill="{CYAN}" fill-opacity=".12" stroke="{CYAN}" stroke-opacity=".35"/>
+  {text(777, 145, "WebRTC P2P + WS", 9.5, CYAN, MONO, 600, "middle")}
+
+  <!-- Bloco Server -->
+  <rect x="572" y="158" width="266" height="42" rx="7" fill="{BG}" stroke="{BLUE}" stroke-opacity=".65"/>
+  <circle cx="588" cy="179" r="4" fill="{SKY}"/>
+  {text(600, 175, "SERVER · SELF-HOSTED", 10, SKY, MONO, 700, "start", 'letter-spacing="1"')}
+  {text(600, 191, "Node.js + PostgreSQL + Admin", 12, TEXT, MONO, 500)}
+</g>
+"""
+    save(
+        "project-nexo-screen.svg",
+        svg(
+            W,
+            H,
+            body,
+            "Nexo Screen — Streaming P2P: Electron + C++17 WASAPI + WebRTC 1440p 60 FPS com servidor self-hosted em Node.js e PostgreSQL",
+        ),
+    )
+
+
 def project_blockchain_wide():
     """Card destaque full-width com mini-diagrama Off-chain <-> On-chain."""
     W, H = 880, 232
@@ -436,6 +521,7 @@ def main():
         title(slug, num, cmd, tag)
     about()
 
+    project_nexo_wide()
     project_half(
         "gar-painel",
         "ECOSSISTEMA G.A.R · WEB",

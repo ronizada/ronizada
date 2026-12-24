@@ -19,6 +19,10 @@
 ## <img src="profile/title-projects.svg" width="880" alt="02 / Projetos em destaque" />
 
 <p align="center">
+  <a href="https://github.com/ronizada/nexo-screen-oss"><img src="profile/project-nexo-screen.svg" width="880" alt="Nexo Screen — Streaming P2P Self-Hosted (Electron + C++17 WASAPI + WebRTC)" /></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/ronizada/gar-painel"><img src="profile/project-gar-painel.svg" width="49%" alt="G.A.R — Painel Tático Web" /></a>
   <a href="https://github.com/ronizada/gar-bot"><img src="profile/project-gar-bot.svg" width="49%" alt="G.A.R — Bot Discord" /></a>
 </p>
@@ -39,13 +43,13 @@
 </p>
 
 ◆ **LINGUAGENS**<br>
-<kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>Java</kbd> <kbd>Solidity</kbd> <kbd>SQL</kbd>
+<kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>Java</kbd> <kbd>C++17</kbd> <kbd>Solidity</kbd> <kbd>SQL</kbd>
 
-◆ **FRONTEND & WEB**<br>
-<kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Vite</kbd> <kbd>Tailwind CSS</kbd> <kbd>HTML5</kbd> <kbd>CSS3</kbd>
+◆ **FRONTEND & DESKTOP**<br>
+<kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Vite</kbd> <kbd>Tailwind CSS</kbd> <kbd>Electron</kbd> <kbd>HTML5</kbd> <kbd>CSS3</kbd>
 
-◆ **BACKEND, BOTS & WEB3**<br>
-<kbd>FastAPI</kbd> <kbd>Node.js</kbd> <kbd>Express</kbd> <kbd>discord.py</kbd> <kbd>SQLAlchemy</kbd> <kbd>gRPC</kbd> <kbd>Socket.IO</kbd> <kbd>Ethereum · MetaMask</kbd>
+◆ **BACKEND, TEMPO REAL & WEB3**<br>
+<kbd>FastAPI</kbd> <kbd>Node.js</kbd> <kbd>Express</kbd> <kbd>WebRTC</kbd> <kbd>discord.py</kbd> <kbd>SQLAlchemy</kbd> <kbd>gRPC</kbd> <kbd>Socket.IO</kbd> <kbd>Ethereum · MetaMask</kbd>
 
 ◆ **BANCO DE DADOS & INFRA**<br>
 <kbd>PostgreSQL</kbd> <kbd>SQLite</kbd> <kbd>Docker</kbd> <kbd>NGINX</kbd> <kbd>Grafana Loki</kbd> <kbd>Git</kbd> <kbd>GitHub Actions</kbd> <kbd>Discloud</kbd>
