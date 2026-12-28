@@ -38,9 +38,9 @@ def header():
     W, H = 1200, 320
 
     phrases = [
+        "Desenvolvimento Backend · Java & SQL",
         "Sistemas de Informação · IFES",
-        "Full-Stack · Python · TypeScript · Java",
-        "Automação, Sistemas Distribuídos & Web3",
+        "Arquitetura, APIs & Sistemas Distribuídos",
     ]
     dur = 10.5
     slot = dur / len(phrases)
@@ -65,32 +65,33 @@ def header():
         )
 
     code_lines = [
-        ("const", " roni", " = {", None),
-        ("  curso", ":  ", '"Sistemas de Informação"', ","),
-        ("  campus", ": ", '"IFES · Cachoeiro, ES"', ","),
-        ("  stack", ":  ", '["Python", "TS", "Java"]', ","),
-        ("  foco", ":   ", '["Web", "Bots", "Distribuídos"]', ","),
-        ("  infra", ":  ", '"PostgreSQL · Docker"', ","),
-        ("};", "", "", None),
+        ("header", "", "", None),
+        ("  String ", "curso ", " = ", '"Sistemas de Informação"'),
+        ("  String ", "campus", " = ", '"IFES · Cachoeiro, ES"'),
+        ("  String ", "foco  ", " = ", '"Backend · Java & SQL"'),
+        ("  String ", "base  ", " = ", '"Java · POO · C · Git"'),
+        ("  String ", "trilha", " = ", '"Spring Boot · Docker"'),
+        ("}", "", "", None),
     ]
     code_svg = []
-    for i, (k, sep, v, end) in enumerate(code_lines):
+    for i, (t, name, eq, val) in enumerate(code_lines):
         y = 106 + i * 24
         dl = 0.45 + i * 0.18
         if i == 0:
             spans = (
-                f'<tspan fill="{SKY}">const</tspan>'
-                f'<tspan fill="{TEXT}"> roni</tspan>'
-                f'<tspan fill="{MUTED}"> = {{</tspan>'
+                f'<tspan fill="{SKY}">public class</tspan>'
+                f'<tspan fill="{TEXT}"> RoniProfile</tspan>'
+                f'<tspan fill="{MUTED}"> {{</tspan>'
             )
-        elif k == "};":
-            spans = f'<tspan fill="{MUTED}">}};</tspan>'
+        elif t == "}":
+            spans = f'<tspan fill="{MUTED}">}}</tspan>'
         else:
             spans = (
-                f'<tspan fill="{CYAN}">{esc(k)}</tspan>'
-                f'<tspan fill="{MUTED}">{esc(sep)}</tspan>'
-                f'<tspan fill="{GREEN}">{esc(v)}</tspan>'
-                f'<tspan fill="{MUTED}">{esc(end or "")}</tspan>'
+                f'<tspan fill="{SKY}">{esc(t)}</tspan>'
+                f'<tspan fill="{CYAN}">{esc(name)}</tspan>'
+                f'<tspan fill="{MUTED}">{esc(eq)}</tspan>'
+                f'<tspan fill="{GREEN}">{esc(val)}</tspan>'
+                f'<tspan fill="{MUTED}">;</tspan>'
             )
         code_svg.append(
             f'<text x="722" y="{y}" font-family="{MONO}" font-size="12" fill="#33476b" text-anchor="end">{i+1}</text>'
@@ -163,7 +164,7 @@ def header():
 
 {"".join(rotating)}
 
-{chips(58, 240, ["IFES · SI", "Full-Stack", "Discord Bots", "Web3 & Distribuídos"], SKY, 8, 11.5)}
+{chips(58, 240, ["IFES · SI", "Backend Java", "POO & SQL", "Distribuídos"], SKY, 8, 11.5)}
 
 <!-- Painel de código à direita -->
 <g>
@@ -174,12 +175,12 @@ def header():
   <circle cx="708" cy="59" r="5" fill="#ef4444" fill-opacity=".85"/>
   <circle cx="725" cy="59" r="5" fill="#f59e0b" fill-opacity=".85"/>
   <circle cx="742" cy="59" r="5" fill="#22c55e" fill-opacity=".85"/>
-  {text(764, 63, "roni.profile.ts", 12, MUTED, MONO, 500)}
-  {text(1132, 63, "TS · UTF-8", 10.5, "#4a628a", MONO, 600, "end", 'letter-spacing="1"')}
+  {text(764, 63, "RoniProfile.java", 12, MUTED, MONO, 500)}
+  {text(1132, 63, "JAVA · UTF-8", 10.5, "#4a628a", MONO, 600, "end", 'letter-spacing="1"')}
   {"".join(code_svg)}
 </g>
 """
-    save("header.svg", svg(W, H, body, "Roni Herculano — Sistemas de Informação no IFES · Full-Stack & Sistemas Distribuídos"))
+    save("header.svg", svg(W, H, body, "Roni Herculano — Sistemas de Informação no IFES · Desenvolvimento Backend com Java"))
 
 
 # ------------------------------------------------------------------ titles
@@ -214,8 +215,8 @@ def about():
     W, H = 880, 198
     highlights = [
         ("FORMAÇÃO", "Sistemas de Informação · IFES", BLUE),
-        ("ESPECIALIDADE", "Web, APIs, Bots & Blockchain", CYAN),
-        ("BASE TÉCNICA", "Python · TypeScript · PostgreSQL", GREEN),
+        ("FOCO ATUAL", "Desenvolvimento Backend · Java", CYAN),
+        ("BASE & TRILHA", "Java · SQL · Git → Spring Boot", GREEN),
     ]
     right_rows = []
     for i, (k, v, col) in enumerate(highlights):
@@ -244,12 +245,12 @@ def about():
 <g clip-path="url(#abClip)"><rect x="0" y="0" width="{W}" height="3" fill="url(#topAccent)"/></g>
 {corners(W, H, 10, 12, BORDER_HI)}
 
-{text(30, 38, "SOBRE MIM · DESENVOLVIMENTO DE SOFTWARE", 11, SKY, MONO, 700, "start", 'letter-spacing="2"')}
-{text(30, 72, "Estudante de Sistemas de Informação no IFES (Cachoeiro de", 15, SUBTEXT, SANS, 400)}
-{text(30, 96, "Itapemirim, ES), focado em construir aplicações completas —", 15, SUBTEXT, SANS, 400)}
-{text(30, 120, "de painéis web e bots em produção a sistemas distribuídos.", 15, SUBTEXT, SANS, 400)}
+{text(30, 38, "SOBRE MIM · DESENVOLVIMENTO BACKEND", 11, SKY, MONO, 700, "start", 'letter-spacing="2"')}
+{text(30, 72, "Estudante de Sistemas de Informação no IFES (ES),", 15, SUBTEXT, SANS, 400)}
+{text(30, 96, "direcionando minha formação para Backend com Java,", 15, SUBTEXT, SANS, 400)}
+{text(30, 120, "bancos de dados SQL e boas práticas de engenharia.", 15, SUBTEXT, SANS, 400)}
 
-{chips(30, 146, ["IFES · SI", "Full-Stack", "Bots & APIs", "Distribuídos"], CYAN, 8, 11.5)}
+{chips(30, 146, ["IFES · SI", "Backend Java", "POO & SQL", "Git"], CYAN, 8, 11.5)}
 
 <line x1="552" y1="26" x2="552" y2="{H-26}" stroke="{BORDER}" stroke-width="1"/>
 {"".join(right_rows)}
@@ -260,7 +261,7 @@ def about():
             W,
             H,
             body,
-            "Estudante de Sistemas de Informação no IFES, construindo aplicações full-stack, bots em produção e sistemas distribuídos.",
+            "Estudante de Sistemas de Informação no IFES, focado em Desenvolvimento Backend com Java, SQL e boas práticas de engenharia.",
         ),
     )
 
@@ -304,6 +305,91 @@ def project_half(slug: str, kicker: str, name: str, desc: str, stack, color: str
         out.append(text(24, 98 + i * 21, ln, 13.8, SUBTEXT))
     out.append(chips(24, H - 44, stack, color, 7, 11))
     save(f"project-{slug}.svg", svg(W, H, "\n".join(out), f"{name}: {desc}"))
+
+
+def project_achados_grpc_wide():
+    """Card destaque full-width do projeto Java + JavaFX + PostgreSQL + gRPC."""
+    W, H = 880, 232
+    status = "JAVA · POSTGRESQL"
+    stw = int(len(status) * 6.9) + 28
+    desc = (
+        "Sistema de gestão de achados e perdidos em Java (JavaFX, DAO/Service e JDBC) "
+        "com PostgreSQL, relatórios JasperReports e comunicação distribuída via gRPC."
+    )
+    lines = wrap(desc, 56)[:3]
+
+    body = f"""
+<defs>
+  <linearGradient id="sweepJ" x1="0" x2="1">
+    <stop offset="0" stop-color="{AMBER}" stop-opacity="0"/>
+    <stop offset=".5" stop-color="{AMBER}"/>
+    <stop offset="1" stop-color="{SKY}" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="clipJ"><rect width="{W}" height="{H}" rx="12"/></clipPath>
+  <radialGradient id="glJ" cx=".88" cy=".2" r=".7">
+    <stop offset="0" stop-color="{AMBER}" stop-opacity=".18"/>
+    <stop offset=".55" stop-color="{BLUE}" stop-opacity=".10"/>
+    <stop offset="1" stop-color="{BLUE}" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>
+<rect width="{W}" height="{H}" rx="12" fill="url(#glJ)"/>
+<g clip-path="url(#clipJ)">
+  <rect x="-260" y="0" width="260" height="3" fill="url(#sweepJ)">
+    <animate attributeName="x" values="-260;{W};{W}" keyTimes="0;.55;1" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+</g>
+{corners(W, H, 10, 12, BORDER_HI)}
+
+{text(28, 36, "JAVA · SISTEMAS DISTRIBUÍDOS · IFES", 11, AMBER, MONO, 700, "start", 'letter-spacing="2"')}
+{text(28, 70, "Achados & Perdidos — Java & gRPC", 24, TEXT, SANS, 800)}
+
+<rect x="{W-24-stw}" y="20" width="{stw}" height="22" rx="11" fill="{GREEN}" fill-opacity=".12" stroke="{GREEN}" stroke-opacity=".5"/>
+<circle cx="{W-24-stw+12}" cy="31" r="3.5" fill="{GREEN}">
+  <animate attributeName="opacity" values="1;.3;1" dur="1.7s" repeatCount="indefinite"/>
+</circle>
+{text(W-24-stw/2+6, 35, status, 10, GREEN, MONO, 700, "middle", 'letter-spacing="1"')}
+
+{"".join(text(28, 102 + i * 22, ln, 14, SUBTEXT) for i, ln in enumerate(lines))}
+
+{chips(28, H - 44, ["Java", "JavaFX", "PostgreSQL", "JDBC", "gRPC", "Protobuf"], AMBER, 7, 11)}
+
+<!-- Mini diagrama Cliente Java <-> Servidor gRPC/PostgreSQL -->
+<g>
+  <rect x="556" y="54" width="298" height="158" rx="10" fill="{PANEL2}" stroke="{BORDER_HI}"/>
+  {text(572, 74, "ARQUITETURA EM CAMADAS", 10, MUTED, MONO, 700, "start", 'letter-spacing="1.6"')}
+
+  <!-- Bloco Cliente Java -->
+  <rect x="572" y="84" width="266" height="42" rx="7" fill="{BG}" stroke="{AMBER}" stroke-opacity=".6"/>
+  <circle cx="588" cy="105" r="4" fill="{AMBER}"/>
+  {text(600, 101, "APP · JAVA + JAVAFX", 10, AMBER, MONO, 700, "start", 'letter-spacing="1"')}
+  {text(600, 117, "DAO · Service · JDBC · Jasper", 12, TEXT, MONO, 500)}
+
+  <!-- Conector animado -->
+  <line x1="705" y1="126" x2="705" y2="158" stroke="{SKY}" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="705" cy="128" r="3" fill="{SKY}">
+    <animate attributeName="cy" values="128;156;128" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="720" y="133" width="114" height="18" rx="4" fill="{SKY}" fill-opacity=".12" stroke="{SKY}" stroke-opacity=".35"/>
+  {text(777, 145, "gRPC · Protobuf", 9.5, SKY, MONO, 600, "middle")}
+
+  <!-- Bloco Servidor + Banco -->
+  <rect x="572" y="158" width="266" height="42" rx="7" fill="{BG}" stroke="{BLUE}" stroke-opacity=".65"/>
+  <circle cx="588" cy="179" r="4" fill="{GREEN}"/>
+  {text(600, 175, "SERVER · PERSISTÊNCIA", 10, GREEN, MONO, 700, "start", 'letter-spacing="1"')}
+  {text(600, 191, "Python gRPC + PostgreSQL", 12, TEXT, MONO, 500)}
+</g>
+"""
+    save(
+        "project-achados-grpc.svg",
+        svg(
+            W,
+            H,
+            body,
+            "Achados & Perdidos — Java & gRPC: sistema em Java/JavaFX com camadas DAO/Service, PostgreSQL, JasperReports e servidor gRPC",
+        ),
+    )
 
 
 def project_nexo_wide():
@@ -521,6 +607,7 @@ def main():
         title(slug, num, cmd, tag)
     about()
 
+    project_achados_grpc_wide()
     project_nexo_wide()
     project_half(
         "gar-painel",
