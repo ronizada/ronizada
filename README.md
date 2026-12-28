@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/roni-herculano-55b6a8285/"><img src="https://img.shields.io/badge/LINKEDIN-0d1322?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YmRmOCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/roni-herculano/"><img src="https://img.shields.io/badge/LINKEDIN-0d1322?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YmRmOCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
 <a href="https://github.com/ronizada/Achados-Perdidos-gRPC"><img src="https://img.shields.io/badge/PROJETO%20JAVA%20%C2%B7%20gRPC-f59e0b?style=for-the-badge&logo=openjdk&logoColor=070b14" alt="Projeto Java + gRPC" /></a>
 <a href="https://github.com/ronizada?tab=repositories"><img src="https://img.shields.io/badge/REPOSITÓRIOS-0d1322?style=for-the-badge&logo=git&logoColor=22d3ee" alt="Repositórios no GitHub" /></a>
 
@@ -79,7 +79,7 @@
 
 <p><em>Aberto a estágios, projetos desafiadores e boas conversas sobre desenvolvimento e arquitetura de software.</em></p>
 
-<a href="https://www.linkedin.com/in/roni-herculano-55b6a8285/">LinkedIn</a> ·
+<a href="https://www.linkedin.com/in/roni-herculano/">LinkedIn</a> ·
 <a href="https://github.com/ronizada?tab=repositories">Repositórios</a> ·
 <a href="https://github.com/ronizada/Achados-Perdidos-gRPC">Projeto Java (gRPC)</a>
 
